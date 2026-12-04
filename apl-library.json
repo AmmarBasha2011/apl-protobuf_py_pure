@@ -1,0 +1,20 @@
+{
+  "name": "protobuf_py_pure",
+  "package": "protobuf-py-pure",
+  "version": "1.0.0",
+  "title": "مكتبة protobuf_py_pure — مكتبة protobuf للغة APL للغة APL",
+  "description": "مكتبة protobuf للغة APL. كلمات عربية للغة APL تلف حزمة protobuf.",
+  "entry": "protobuf_py_pure_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "protobuf-py-pure"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "protobuf_py_pure"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-protobuf_py_pure"
+}
