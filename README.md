@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة protobuf_py_pure للغة APL
 
 مكتبة protobuf للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `protobuf`.
